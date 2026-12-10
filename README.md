@@ -1,43 +1,55 @@
-### Hi there, welcome to my profile! 👋
+# Hi, welcome to my profile! 👋
 
-<!--
-**MHowells/MHowells** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist | Operational Researcher | PhD**
 
-Here are some ideas to get you started:
+I develop mathematical and computational approaches to understanding complex systems and supporting data-driven decision-making, with a particular interest in healthcare.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-[![Matthew's GitHub stats](https://github-readme-stats.vercel.app/api?username=MHowells)](https://github.com/anuraghazra/github-readme-stats)
--->
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/matthewahowells/)
+[![ORCID](assets/badges/orcid.svg)](https://orcid.org/0000-0002-3931-7027)
+[![ResearchGate](assets/badges/researchgate.svg)](https://www.researchgate.net/profile/Matthew-Howells-2)
+[![Scholar](assets/badges/scholar.svg)](https://scholar.google.com/citations?user=71sfmvwAAAAJ&hl=en)
+[![BlueSky](assets/badges/bluesky.svg)](https://bsky.app/profile/howellsma.bsky.social)
 
 ## 👨‍🎓 About Me
 
-- 🎓 Mathematics PhD Student at Cardiff University.
-- 🏥 Keen interest in Operational Research applied to healthcare.
-- 🦴 Currently working on modelling orthopaedic care pathways with Cardiff & Vale University Health Board.
-- 📫 Contact me by email at HowellsMA@cardiff.ac.uk, or on [LinkedIn](https://www.linkedin.com/in/matthewahowells/)
-- 😄 Pronouns: He/him
+I'm a data scientist with a background in mathematics and operational research, passionate about using data and computational methods to solve complex, real-world problems.
 
-## 🔗 Links
+My doctoral research at Cardiff University involved developing data-driven models of orthopaedic care in collaboration with Cardiff and Vale University Health Board.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/matthewahowells/)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=ORCID&logoColor=white)](https://orcid.org/0000-0002-3931-7027)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=ResearchGate&logoColor=white)](https://www.researchgate.net/profile/Matthew-Howells-2)
-[![Scholar](https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=GoogleScholar&logoColor=white)](https://scholar.google.com/citations?user=71sfmvwAAAAJ&hl=en)
-[![BlueSky](https://img.shields.io/badge/BlueSky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/howellsma.bsky.social)
-[![X](https://img.shields.io/badge/X_(Formerly_Twitter)-000000?style=for-the-badge&logo=X&logoColor=white)](https://twitter.com/howellsma)
+My experience spans machine learning, simulation modelling, statistical analysis and mathematical optimisation. I primarily work with Python and R, with an emphasis on developing reliable, well-documented and reproducible solutions.
 
-## 🧰 Languages 
+## 🧰 Languages & Tools
 
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/r/r-original.svg" title="R" alt="R" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/latex/latex-original.svg" title="Latex" alt="Latex" width="40" height="40"/>&nbsp;
-</div>
+**Programming & Data Science**
+
+![Python](assets/badges/python.svg)
+![R](assets/badges/r.svg)
+![NumPy](assets/badges/numpy.svg)
+![pandas](assets/badges/pandas.svg)
+![SciPy](assets/badges/scipy.svg)
+![scikit-learn](assets/badges/scikit-learn.svg)
+![tidyverse](assets/badges/tidyverse.svg)
+![ggplot2](assets/badges/ggplot2.svg)
+![Ciw](assets/badges/ciw.svg)
+![Matplotlib](assets/badges/matplotlib.svg)
+![Graphviz](assets/badges/graphviz.svg)
+
+**Development & Reproducible Research**
+
+![Git](assets/badges/git.svg)
+![GitHub](assets/badges/github.svg)
+![pytest](assets/badges/pytest.svg)
+![Jupyter](assets/badges/jupyter.svg)
+![LaTeX](assets/badges/latex.svg)
+![Zenodo](assets/badges/zenodo.svg)
+
+## 🔍 Research & Technical Interests
+
+![Machine Learning](assets/badges/machine-learning.svg)
+![Simulation Modelling](assets/badges/simulation-modelling.svg)
+![Mathematical Optimisation](assets/badges/mathematical-optimisation.svg)
+![Statistical Analysis](assets/badges/statistical-analysis.svg)
+![Healthcare Analytics](assets/badges/healthcare-analytics.svg)
+![Decision Support](assets/badges/decision-support.svg)
+![Open-Source Software](assets/badges/open-source-software.svg)
+![Data Visualisation](assets/badges/data-visualisation.svg)
